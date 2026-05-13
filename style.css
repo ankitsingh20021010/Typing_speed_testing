@@ -1,0 +1,104 @@
+/* style.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#fff8dc;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.container{
+  width:100%;
+  max-width:800px;
+  background:#fff4b3;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1{
+  text-align:center;
+  color:#222;
+  margin-bottom:25px;
+}
+
+.quote-box{
+  background:#fffbe6;
+  border:2px solid #f4d03f;
+  padding:20px;
+  border-radius:12px;
+  margin-bottom:20px;
+  font-size:20px;
+  line-height:1.7;
+  color:#333;
+}
+
+textarea{
+  width:100%;
+  height:150px;
+  padding:15px;
+  border:none;
+  outline:none;
+  resize:none;
+  border-radius:12px;
+  font-size:18px;
+  background:white;
+  margin-bottom:25px;
+  border:2px solid #f7dc6f;
+}
+
+textarea:focus{
+  border-color:#f1c40f;
+}
+
+.stats{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  margin-bottom:25px;
+}
+
+.card{
+  flex:1;
+  background:#fffbe6;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  border:2px solid #f4d03f;
+}
+
+.card h2{
+  font-size:32px;
+  color:#222;
+}
+
+.card p{
+  margin-top:8px;
+  color:#555;
+}
+
+button{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  background:#f1c40f;
+  color:#222;
+  font-size:18px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#d4ac0d;
+}
